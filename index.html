@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UniConnect Student Portal</title>
+<meta name="claude:search" content="A student portal with profile, courses, attendance, assignments, timetable, results and notifications. Students can add, edit and delete courses, assignments and attendance records. Blue sidebar layout, also known as a university portal or campus management dashboard.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login"><div class="box"><h1>UniConnect</h1><p id="lmsg"></p>
+<label id="lnl">Full name<input id="ln" autocomplete="name"></label>
+<label>Roll number<input id="lr" autocomplete="username"></label>
+<label>Password<input id="lp" type="password"></label>
+<p class="bad" id="lerr" role="alert"></p>
+<button type="button" class="btn" id="lbtn" data-in="1"></button>
+<p><button type="button" class="btn alt" id="lsw" data-sw="1"></button></p></div></div>
+<nav id="nav" aria-label="Sections"></nav>
+<main id="main"></main>
+<dialog id="dlg"><form method="dialog" id="form"></form></dialog>
+<script src="script.js"></script>
+</body>
+</html>
